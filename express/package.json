@@ -1,0 +1,24 @@
+{
+  "type": "module",
+  "name": "express",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22.5.0 <25"
+  },
+
+  "scripts": {
+  "dev": "node --watch --env-file=.env app.js",
+  "build": "npm install",
+  "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  }
+  
+}

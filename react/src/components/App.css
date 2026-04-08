@@ -1,0 +1,142 @@
+
+
+body {
+    margin: 0;
+    background-color: #0047ab;
+    color: #ffd700;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.title {
+    margin: 0 0 20px 0;
+    text-align: left;
+    color: #ffd700;
+}
+
+.nav {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.nav button {
+    background-color: #ffd700;
+    color: #0047ab;
+    border: none;
+    padding: 10px 18px;
+    margin-right: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.nav button:hover {
+    opacity: 0.9;
+}
+
+.divider {
+    border: none;
+    border-top: 2px solid #ffd700;
+    margin-bottom: 30px;
+}
+
+.center-area {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: center;
+}
+
+.form-box,
+.players-box {
+    background-color: #00337a;
+    border: 2px solid #ffd700;
+    border-radius: 12px;
+    padding: 30px;
+    width: 500px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.form-box h2,
+.players-box h2 {
+    margin-top: 0;
+    color: #ffd700;
+}
+
+.player-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.player-form label {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.player-form input,
+.player-form select {
+    margin-top: 6px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ffd700;
+    border-radius: 6px;
+    background-color: white;
+    color: #0047ab;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #ffd700;
+    color: #0047ab;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    opacity: 0.9;
+}
+
+.message {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.players-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    color: #ffd700;
+}
+
+.players-table th,
+.players-table td {
+    border: 1px solid #ffd700;
+    padding: 12px;
+    text-align: center;
+}
+
+.players-table th {
+    background-color: #00285f;
+}
+
+.players-table tr:nth-child(even) {
+    background-color: #003b8f;
+}
+
+.players-table tr:nth-child(odd) {
+    background-color: #0047ab;
+}
